@@ -2,28 +2,28 @@
 class ExecutorBeta < Formula
   desc "Run Executor locally and connect your agents to your apps"
   homepage "https://executor.sh"
-  version "2.0.0-beta.87"
+  version "2.0.0-beta.88"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/UsefulSoftwareCo/executor/releases/download/executor%402.0.0-beta.87/executor-2.0.0-beta.87-darwin-arm64.tgz"
-      sha256 "0a42e606a30dd0de6c558d10292302273b4c912dd97e48b9e4451c590ed6747e"
+      url "https://github.com/UsefulSoftwareCo/executor/releases/download/executor%402.0.0-beta.88/executor-2.0.0-beta.88-darwin-arm64.tgz"
+      sha256 "9cc9c210ef721005bb2c3a3bea8eba2216b92abe68cbeb82e8a3897369430fb8"
     end
     on_intel do
-      url "https://github.com/UsefulSoftwareCo/executor/releases/download/executor%402.0.0-beta.87/executor-2.0.0-beta.87-darwin-x64.tgz"
-      sha256 "9e289e89a5aa3cbebec2541a41121d969d64a7df52d977eb848a317bc2cb7682"
+      url "https://github.com/UsefulSoftwareCo/executor/releases/download/executor%402.0.0-beta.88/executor-2.0.0-beta.88-darwin-x64.tgz"
+      sha256 "5e510603dd0855126e854dfb6d95286c0af1f03120f8b5244f937a0f4dd6cf05"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/UsefulSoftwareCo/executor/releases/download/executor%402.0.0-beta.87/executor-2.0.0-beta.87-linux-arm64.tgz"
-      sha256 "d6a50ab204e7d1ff65d9e3fef8a604c83cc2d318ce062cd5e1fec95e83a9509b"
+      url "https://github.com/UsefulSoftwareCo/executor/releases/download/executor%402.0.0-beta.88/executor-2.0.0-beta.88-linux-arm64.tgz"
+      sha256 "de5732032bc09de233df1dfc4bec5655a8115d449877ca24c1a2f86b6d592948"
     end
     on_intel do
-      url "https://github.com/UsefulSoftwareCo/executor/releases/download/executor%402.0.0-beta.87/executor-2.0.0-beta.87-linux-x64.tgz"
-      sha256 "55b706ffd4d7cc5cc0fe3686b0582cee72b272b6efeb47e099e7bec1e7c1b29c"
+      url "https://github.com/UsefulSoftwareCo/executor/releases/download/executor%402.0.0-beta.88/executor-2.0.0-beta.88-linux-x64.tgz"
+      sha256 "1df047bb833c2cafa678dc899fb8932139502ab5235205c88220cdc78cd3b096"
     end
   end
 
