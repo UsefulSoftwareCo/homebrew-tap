@@ -2,28 +2,28 @@
 class ExecutorBeta < Formula
   desc "Run Executor locally and connect your agents to your apps"
   homepage "https://executor.sh"
-  version "2.0.0-beta.120"
+  version "2.0.0-beta.121"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/UsefulSoftwareCo/executor/releases/download/executor%402.0.0-beta.120/executor-2.0.0-beta.120-darwin-arm64.tgz"
-      sha256 "c0c1facd8f9262c92d1c2759365f235ae944436629f7e666b821bcb651b1f7c1"
+      url "https://github.com/UsefulSoftwareCo/executor/releases/download/executor%402.0.0-beta.121/executor-2.0.0-beta.121-darwin-arm64.tgz"
+      sha256 "c678cb023ba84e1e0f1241639e71ee301ee871a8dce77bf32ac1aef30aee2981"
     end
     on_intel do
-      url "https://github.com/UsefulSoftwareCo/executor/releases/download/executor%402.0.0-beta.120/executor-2.0.0-beta.120-darwin-x64.tgz"
-      sha256 "772584cc2d747a7fe72d8c68e2490ce6fa14225e2e89de24ea27be92e0ca42b1"
+      url "https://github.com/UsefulSoftwareCo/executor/releases/download/executor%402.0.0-beta.121/executor-2.0.0-beta.121-darwin-x64.tgz"
+      sha256 "ba33169b16e0a592bd432ced8d94b9fea28899ef803046f472e92468cb5b7e24"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/UsefulSoftwareCo/executor/releases/download/executor%402.0.0-beta.120/executor-2.0.0-beta.120-linux-arm64.tgz"
-      sha256 "489fde2aaa374b4341e516f22c144bc6b031d5ccafe0a2ce3a01de48db1e4ee2"
+      url "https://github.com/UsefulSoftwareCo/executor/releases/download/executor%402.0.0-beta.121/executor-2.0.0-beta.121-linux-arm64.tgz"
+      sha256 "9a25474ca589f165bc502eaed17cdf5dd4cba337b14a567e3932623476ed6deb"
     end
     on_intel do
-      url "https://github.com/UsefulSoftwareCo/executor/releases/download/executor%402.0.0-beta.120/executor-2.0.0-beta.120-linux-x64.tgz"
-      sha256 "022eb0c3b4307ad41e09621f8443fe3a5fae10bcae063179d93428342b7b2ba9"
+      url "https://github.com/UsefulSoftwareCo/executor/releases/download/executor%402.0.0-beta.121/executor-2.0.0-beta.121-linux-x64.tgz"
+      sha256 "2b347689117fc579f1fb21e47838ed7b147ec878de16b5bcfef14845d5084a7f"
     end
   end
 
